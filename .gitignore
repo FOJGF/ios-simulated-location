@@ -1,0 +1,15 @@
+.DS_Store
+._*
+*.log
+*.local
+.env
+.env.*
+logs/
+local/
+private/
+screenshots/
+*.mobileprovision
+*.p12
+*.pem
+*.key
+
