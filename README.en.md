@@ -104,7 +104,9 @@ This error may occur when the development connection is not ready. The error cod
 
 ### Will the Simulated Location Stay Active?
 
-It will remain active as long as the iPhone is not shut down or restarted. Shutting down or restarting clears the simulated location, so you will need to follow the steps again to set it.
+Shutting down or restarting the iPhone clears the simulated location. Set it again if you want to continue using it.
+
+**Note:** When switching from Wi-Fi to cellular data or from cellular data back to Wi-Fi, iOS may recalculate your current location and clear the simulated location. Check your current location in Maps after switching networks and reapply the simulated location if needed.
 
 ### Does This Change the Mac's Location or IP Address?
 
